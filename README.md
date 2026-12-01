@@ -2,7 +2,6 @@
 
 [![Version Badge][version-image]][project-url]
 [![License][license-image]][license-url]
-[![Build Status][build-image]][build-url]
 
 > Parse a CSS selector string
 
@@ -92,7 +91,5 @@ This project is dedicated to the public domain as described by the [Unlicense](h
 
 [project-url]: https://github.com/ryanmorr/parselector
 [version-image]: https://img.shields.io/github/package-json/v/ryanmorr/parselector?color=blue&style=flat-square
-[build-url]: https://github.com/ryanmorr/parselector/actions
-[build-image]: https://img.shields.io/github/actions/workflow/status/ryanmorr/parselector/node.js.yml?style=flat-square
 [license-image]: https://img.shields.io/github/license/ryanmorr/parselector?color=blue&style=flat-square
 [license-url]: UNLICENSE
